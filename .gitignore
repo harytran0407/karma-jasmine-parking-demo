@@ -1,0 +1,8 @@
+# Thư viện (nặng, ai cũng tự cài được bằng npm install)
+node_modules/
+
+# Báo cáo coverage (tự sinh ra khi chạy karma)
+coverage/
+
+# Log file của npm
+*.log
