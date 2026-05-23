@@ -1,6 +1,3 @@
-// Fix 3: KHÔNG dùng require(), KHÔNG dùng jest.fn()
-// Dùng jasmine.createSpyObj() — API gốc của Karma/Jasmine
-
 describe('ParkingLotService (có Mock Dependencies)', () => {
 
   let service;
