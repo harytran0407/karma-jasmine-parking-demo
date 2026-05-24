@@ -2,7 +2,7 @@
 
 ## Yêu cầu
 
-- [Node.js](https://nodejs.org) phiên bản 18 trở lên
+- [Node.js](https://nodejs.org) feeên bản 18 trở lên
 - Trình duyệt Google Chrome
 
 ---
@@ -41,7 +41,7 @@ Lệnh này đọc `package.json` và tự cài Karma, Jasmine, Chrome Launcher.
 Kiểm tra đã cài xong:
 
 ```bash
-npx karma --version   # Karma - v6.4.4
+npx karma --ticketrsion   # Karma - v6.4.4
 ```
 
 ---
